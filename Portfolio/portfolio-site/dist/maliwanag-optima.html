@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maliwanag Optima, a solar planning web application. Frontend and backend development by Terenz Luel G. Exaltado.">
+  <meta name="theme-color" content="#19344e">
+  <title>Maliwanag Optima — Terenz Exaltado</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="optima-theme.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header detail-header"><div class="container header-inner"><a class="wordmark" href="index.html" aria-label="Terenz Exaltado home">te<span>.</span></a><a class="back-link" href="index.html#projects"><span aria-hidden="true">←</span> Back to portfolio</a></div></header>
+  <main id="main">
+    <section class="container case-hero" aria-labelledby="case-title">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Portfolio</a><span aria-hidden="true">/</span><span aria-current="page">Maliwanag Optima</span></nav>
+      <div class="case-title-row"><img class="case-logo" src="assets/maliwanag-optima-logo.png" width="92" height="92" alt="Maliwanag Optima logo"><div><p class="eyebrow">FEATURED PROJECT / FULL-STACK DEVELOPMENT</p><h1 id="case-title">Maliwanag<span class="brand-highlight">Optima</span></h1></div></div>
+      <p class="case-intro">From sunlight to possibility. A solar planning web application that brings site layout, energy modeling, and preliminary financial assessment into one browser workspace.</p>
+      <ul class="tech-tags" aria-label="Main project technologies"><li>Python / Flask</li><li>HTML / CSS / JavaScript</li><li>Leaflet</li><li>pvlib</li><li>NASA POWER</li><li>OpenWeather</li></ul>
+      <dl class="case-meta"><div><dt>MY ROLE</dt><dd>Full-stack developer</dd></div><div><dt>MY CONTRIBUTION</dt><dd>Independently built the frontend and backend</dd></div><div><dt>PLATFORM</dt><dd>Desktop-first web application</dd></div></dl>
+    </section>
+    <div class="container"><figure class="case-main-figure"><a href="assets/optima-design.jpg" target="_blank" rel="noopener" aria-label="Open full Design workspace screenshot in a new tab"><img src="assets/optima-design.jpg" width="1320" height="743" alt="Maliwanag Optima Design workspace, with equipment settings and solar-panel layout on a satellite map"></a><figcaption>Design workspace and project controls, reproduced from the project documentation. The interface shows a deterministic test project. Select the image to view it at full size.</figcaption></figure></div>
+    <section class="container case-overview" aria-labelledby="overview-title">
+      <div><p class="section-label">01 / THE PROJECT</p><h2 id="overview-title">Making solar planning<br>easier to explore.</h2><p>Maliwanag Optima lets users map a proposed solar site, configure equipment and assumptions, and review preliminary generation, storage, and financial results. It connects an interactive browser interface to a Flask server and a shared Python calculation model.</p><p>I developed both sides of the application: the frontend that users work with and the backend that handles their inputs and returns modeled results.</p></div>
+      <div class="contribution-box"><h3>What I built</h3><ul><li><strong>Frontend:</strong> the Design and Results workspaces, interactive map controls, equipment and simulation inputs, charts, tables, and guided help.</li><li><strong>Backend:</strong> Flask endpoints, input validation, weather-data retrieval, and the calculation workflow for layout, generation, storage, and finances.</li><li><strong>Application workflow:</strong> browser-based project save/load, scenario comparisons, daily and hourly logs, and printable proposal reports.</li></ul></div>
+    </section>
+    <section class="case-features" aria-labelledby="features-title"><div class="container"><p class="section-label">02 / CORE FEATURES</p><h2 id="features-title">A connected planning workflow.</h2><div class="feature-grid">
+      <article class="feature-item"><span>01 / MAP &amp; CONFIGURE</span><h3>Interactive site design</h3><p>Draw solar boundaries and blocked zones, configure equipment and spacing, and preview complete panel footprints within the usable area.</p></article>
+      <article class="feature-item"><span>02 / MODEL &amp; EXPLORE</span><h3>Solar resource &amp; generation</h3><p>Use NASA POWER historical weather for the annual baseline, with pvlib-based PV modeling and separate OpenWeather-based short-term scenarios.</p></article>
+      <article class="feature-item"><span>03 / ASSESS &amp; COMPARE</span><h3>Storage &amp; financial reports</h3><p>Review battery operation, itemized costs, NPV, IRR, payback, and modeled cash flows. Compare saved configurations to understand their differences.</p></article>
+      <article class="feature-item"><span>04 / REVIEW &amp; SHARE</span><h3>Logs, guidance &amp; exports</h3><p>Inspect daily and hourly outputs, explore field help and guided tutorials, save projects in the browser, and export printable PDF proposals.</p></article>
+    </div></div></section>
+    <section class="container gallery-section" aria-labelledby="gallery-title"><p class="section-label">03 / INSIDE THE APPLICATION</p><h2 id="gallery-title">From inputs to insight.</h2><p class="gallery-hint">Actual screenshots from the project documentation. Select an image to open the full-size view in a new tab.</p><div class="gallery-grid">
+      <figure><a href="assets/optima-financials.png" target="_blank" rel="noopener" aria-label="Open full Financials screenshot in a new tab"><img src="assets/optima-financials.png" width="1920" height="1080" loading="lazy" alt="Maliwanag Optima Financials report with modeled cost, return, payback, and financing indicators"></a><figcaption><strong>Financial assessment</strong>Summary indicators, financing details, and storage comparisons presented in a dedicated Results workspace.</figcaption></figure>
+      <figure><a href="assets/optima-weather.png" target="_blank" rel="noopener" aria-label="Open full daily generation log screenshot in a new tab"><img src="assets/optima-weather.png" width="1920" height="1080" loading="lazy" alt="Maliwanag Optima daily generation log showing demonstration weather, cloud cover, energy, and electricity value"></a><figcaption><strong>Daily generation &amp; weather</strong>A detailed log connects modeled energy output with weather assumptions and source information.</figcaption></figure>
+    </div><p class="basis-note">These screenshots use deterministic test projects and demonstration weather. Displayed amounts and outputs illustrate the application; they are not measured installation results. The application supports preliminary planning, with model assumptions and limitations documented separately.</p></section>
+    <section class="container stack-section" aria-labelledby="stack-title"><p class="section-label">04 / TECHNOLOGY STACK</p><h2 id="stack-title">The tools behind the application.</h2><table class="stack-table"><caption class="visually-hidden">Maliwanag Optima technology stack</caption><tbody>
+      <tr><th scope="row">Frontend &amp; interface</th><td>HTML, CSS, JavaScript, Bootstrap, Jinja templates</td></tr>
+      <tr><th scope="row">Backend</th><td>Python, Flask, Requests, Waitress</td></tr>
+      <tr><th scope="row">Maps &amp; geometry</th><td>Leaflet, Leaflet.draw, Leaflet-Control-Geocoder, Shapely, pyproj</td></tr>
+      <tr><th scope="row">Models &amp; data</th><td>pvlib, pandas, NumPy</td></tr>
+      <tr><th scope="row">Charts &amp; storage</th><td>Chart.js, browser localStorage, server-side analysis archives</td></tr>
+      <tr><th scope="row">External data</th><td>NASA POWER historical solar/weather data, OpenWeather weather data</td></tr>
+    </tbody></table><p class="credit-note">Project logo and screenshots are reproduced from Maliwanag Optima’s existing assets and documentation. Third-party libraries and data services are credited above; map-provider attribution remains visible in the Design screenshot.</p><div class="case-next"><a class="back-link" href="index.html#projects"><span aria-hidden="true">←</span> Back to all projects</a><a class="text-link" href="mailto:terenzexaltado0902@gmail.com">Let’s talk about the work <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="container footer"><a class="wordmark" href="index.html" aria-label="Terenz Exaltado home">te<span>.</span></a><p>© 2026 Terenz Luel G. Exaltado</p><a href="#main">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>
