@@ -1,0 +1,3 @@
+# Local browser verification files are not part of the website.
+.portfolio-qa/
+.vercel/

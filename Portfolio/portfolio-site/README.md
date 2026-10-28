@@ -4,14 +4,35 @@ A responsive, buildless website made with HTML and CSS. No installation, JavaScr
 
 ## Open the website
 
-Open `dist/index.html` in any modern web browser. Keep the entire `dist` folder together: both HTML pages, `styles.css`, `optima-theme.css`, `favicon.svg`, and `assets/`.
+Open `public/index.html` in any modern web browser. Keep the entire `public` folder together: both HTML pages, `styles.css`, `optima-theme.css`, `favicon.svg`, and `assets/`.
 
-The Projects section links to `dist/maliwanag-optima.html`, a project detail page with an overview, the developer’s role, features, technology stack, and full-size screenshots.
+The Projects section links to `public/maliwanag-optima.html`, a project detail page with an overview, the developer’s role, features, technology stack, and full-size screenshots.
+
+## Deploy with Vercel
+
+This local website maps to `Portfolio/portfolio-site` in the GitHub repository `Standby447/MyPortfolio`. Keep the website files, `public` folder, and `vercel.json` together in that directory. Set Vercel's Root Directory to `Portfolio/portfolio-site`.
+
+The `vercel.json` in that project directory selects the Other framework preset, skips dependency installation and building, and serves its `public` directory. Its `index.html` is the website homepage at `/`; `maliwanag-optima.html` and the assets are served alongside it.
+
+The existing Vercel project already uses `Portfolio/portfolio-site` as its Root Directory. Keep that setting when deploying updates. No Node.js dependencies or build commands are required for this site.
+
+```text
+Portfolio/
+  vercel.json
+  README.md
+  public/
+    index.html
+    maliwanag-optima.html
+    styles.css
+    optima-theme.css
+    favicon.svg
+    assets/
+```
 
 ## Customize
 
-- Edit personal details and section content in `dist/index.html`.
-- Change base styles in `dist/styles.css` and the Maliwanag Optima theme in `dist/optima-theme.css`. The navy, amber, white, and slate colors follow the project’s dashboard theme.
+- Edit personal details and section content in `public/index.html`.
+- Change base styles in `public/styles.css` and the Maliwanag Optima theme in `public/optima-theme.css`. The navy, amber, white, and slate colors follow the project’s dashboard theme.
 - Add genuine projects to the Projects section, including a description, your role, tools, evidence, and any external credits.
 - Add certificates and achievements when available.
 - The Skills section documents technologies present in Maliwanag Optima. The developer confirmed independently building its frontend and backend. No proficiency ratings are claimed.
