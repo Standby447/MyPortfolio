@@ -10,11 +10,11 @@ The Projects section links to `public/maliwanag-optima.html`, a project detail p
 
 ## Deploy with Vercel
 
-This local website maps to `Portfolio/portfolio-site` in the GitHub repository `Standby447/MyPortfolio`. Keep the website files, `public` folder, and `vercel.json` together in that directory. Set Vercel's Root Directory to `Portfolio/portfolio-site`.
+This local website maps to `Portfolio/portfolio-site` in the GitHub repository `Standby447/MyPortfolio`. Keep the website files, `public` folder, and project-level `vercel.json` together in that directory.
 
 The `vercel.json` in that project directory selects the Other framework preset, skips dependency installation and building, and serves its `public` directory. Its `index.html` is the website homepage at `/`; `maliwanag-optima.html` and the assets are served alongside it.
 
-The existing Vercel project already uses `Portfolio/portfolio-site` as its Root Directory. Keep that setting when deploying updates. No Node.js dependencies or build commands are required for this site.
+The live Vercel deployment currently serves from the repository root. A separate `vercel.json` at the GitHub repository root therefore sets its output directory to `Portfolio/portfolio-site/public`. Keep both configuration files: the root configuration supports the current deployment, while the project-level configuration supports a Root Directory of `Portfolio/portfolio-site` if that setting is deliberately changed later. No Node.js dependencies or build commands are required.
 
 ```text
 Portfolio/
