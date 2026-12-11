@@ -9,25 +9,40 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="optima-theme.css">
+  <link rel="stylesheet" href="portfolio-layout.css">
+  <script src="portfolio.js" defer></script>
 </head>
-<body>
+<body class="portfolio-page">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container header-inner">
+  <div class="portfolio-shell">
+    <aside class="portfolio-sidebar" id="portfolio-sidebar" aria-label="Portfolio sidebar">
+      <div class="sidebar-brand">
       <a class="wordmark" href="#home" aria-label="Terenz Exaltado home">te<span>.</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#achievements">Achievements</a>
+        <span>PERSONAL PORTFOLIO</span>
+      </div>
+      <div class="sidebar-profile"><p class="sidebar-name">Terenz Exaltado</p><p>BSIT student<br>IT Specialist applicant</p></div>
+      <nav class="section-nav" aria-label="Portfolio sections">
+        <a href="#home" data-view="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg>Overview</a>
+        <a href="#about" data-view="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg>About me</a>
+        <a href="#skills" data-view="skills"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5-6 7 6 7m8-14 6 7-6 7m-3-16-2 20"/></svg>Skills</a>
+        <a href="#projects" data-view="projects"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="15" rx="2"/><path d="M8 6V3h8v3M3 12h18m-9 0v3"/></svg>Projects</a>
+        <a href="#experience" data-view="experience"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4M6 7h5m-5 4h9"/></svg>Experience</a>
+        <a href="#education" data-view="education"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 10-5 10 5-10 5ZM6 10v7c4 3 8 3 12 0v-7m4-2v8"/></svg>Education</a>
+        <a href="#achievements" data-view="achievements"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="m8 12-2 9 6-3 6 3-2-9"/></svg>Achievements</a>
+        <a href="#contact" data-view="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 5 10 8L22 5"/></svg>Contact</a>
       </nav>
-      <a class="header-contact" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
-    </div>
-  </header>
+      <div class="sidebar-footer"><p>Bacolod City, Philippines</p><span>© 2026 Terenz Exaltado</span></div>
+    </aside>
 
-  <main id="main">
+    <div class="portfolio-workspace">
+      <header class="workspace-header">
+        <a class="wordmark mobile-wordmark" href="#home" aria-label="Terenz Exaltado home">te<span>.</span></a>
+        <div class="workspace-breadcrumb"><span>PORTFOLIO</span><span aria-hidden="true">/</span><strong id="current-view">Overview</strong></div>
+        <a class="workspace-contact" href="#contact">Let’s connect</a>
+        <button class="section-menu" type="button" aria-expanded="false" aria-controls="portfolio-sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Sections</span></button>
+      </header>
+
+  <main class="portfolio-main" id="main" tabindex="-1">
     <section class="hero container" id="home" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">BSIT STUDENT / IT SPECIALIST APPLICANT</p>
@@ -46,11 +61,10 @@
         <div class="art-bottom"><span>TERENZ LUEL G.<br>EXALTADO</span><span class="art-course">BSIT<br>4TH YEAR</span></div>
         <div class="floating-label"><span aria-hidden="true">&lt;/&gt;</span> Support. Troubleshoot. Build.<br><strong>Always learning.</strong></div>
       </div>
-    </section>
-
-    <div class="intro-strip">
+      <div class="intro-strip">
       <div class="container strip-inner"><span>TECHNICAL SUPPORT</span><span aria-hidden="true">✳</span><span>NETWORKING &amp; SYSTEMS</span><span aria-hidden="true">✳</span><span>WEB DEVELOPMENT</span></div>
-    </div>
+      </div>
+    </section>
 
     <section class="section container about-section" id="about" aria-labelledby="about-title">
       <div class="section-label"><span class="section-number">01 /</span> ABOUT ME</div>
@@ -139,6 +153,7 @@
     </section>
   </main>
 
-  <footer class="container footer"><a class="wordmark" href="#home" aria-label="Back to home">te<span>.</span></a><p>© 2026 Terenz Luel G. Exaltado</p><a href="#home">Back to top <span aria-hidden="true">↑</span></a></footer>
+    </div>
+  </div>
 </body>
 </html>

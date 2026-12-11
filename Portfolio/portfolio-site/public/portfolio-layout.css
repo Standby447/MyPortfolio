@@ -1,0 +1,129 @@
+/* Section views share one document, with navigation always within reach. */
+.portfolio-sidebar { padding: 32px; background: #fff; border-right: 1px solid var(--line); }
+.sidebar-brand { display: flex; align-items: center; gap: 18px; }
+.sidebar-brand > span { font-size: .6875rem; line-height: 1.8; letter-spacing: 1.4px; color: var(--muted); max-width: 90px; }
+.sidebar-profile { margin-block: 36px 28px; padding-left: 16px; border-left: 3px solid var(--amber); }
+.sidebar-profile .sidebar-name { color: var(--ink); font-size: 1.125rem; font-weight: 650; margin-bottom: 5px; }
+.sidebar-profile p { color: var(--muted); font-size: .875rem; line-height: 1.7; margin-bottom: 0; }
+.section-nav { display: flex; flex-direction: column; gap: 6px; }
+.section-nav a { display: flex; align-items: center; gap: 14px; padding: 13px 16px; font-size: .9375rem; border: 1px solid transparent; border-radius: 9px; color: #4c6076; line-height: 1.5; }
+.section-nav a::after { content: none; }
+.section-nav a:hover { background: #f3f6f9; color: var(--navy); }
+.section-nav a[aria-current] { background: #fff4d9; border-color: #f1d89b; color: #68490e; font-weight: 650; }
+.section-nav svg, .section-menu svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+.sidebar-footer { margin-top: auto; padding-top: 30px; color: var(--muted); font-size: .8125rem; }
+.sidebar-footer p { margin-bottom: 7px; }
+.sidebar-footer > span { font-size: .75rem; }
+.workspace-header { display: flex; align-items: center; justify-content: space-between; min-height: 80px; padding: 16px 36px; border-bottom: 1px solid var(--line); background: #fff; gap: 20px; }
+.workspace-breadcrumb { display: flex; align-items: center; gap: 14px; color: #7a899b; font-size: .75rem; letter-spacing: 1.2px; }
+.workspace-breadcrumb strong { color: var(--ink); font-size: .9375rem; letter-spacing: 0; font-weight: 600; }
+.workspace-contact { font-size: .875rem; font-weight: 600; padding: 10px 16px; border: 1px solid #d9e1e9; border-radius: 8px; }
+.workspace-contact:hover { background: #fff4d9; border-color: #f1d89b; }
+.mobile-wordmark, .section-menu { display: none; }
+.portfolio-app { height: 100%; scroll-behavior: auto; }
+.portfolio-app .portfolio-page { height: 100%; overflow: hidden; }
+.portfolio-app .portfolio-shell { display: grid; grid-template-columns: 260px minmax(0, 1fr); height: 100vh; height: 100dvh; }
+.portfolio-app .portfolio-sidebar { display: flex; flex-direction: column; overflow-y: auto; min-height: 0; padding: 32px 22px 24px; }
+.portfolio-app .portfolio-workspace { min-width: 0; min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr); }
+.portfolio-app .portfolio-main { padding: 32px; overflow-y: auto; overscroll-behavior-y: contain; scrollbar-gutter: stable; min-height: 0; scroll-behavior: auto; }
+.portfolio-app .portfolio-main:focus { outline: none; }
+.portfolio-app [hidden] { display: none !important; }
+.portfolio-app .portfolio-main > section { width: min(1160px, 100%); margin: 0 auto; min-height: 100%; padding: 40px; background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 4px 22px #182c4305; scroll-margin: 0; }
+.portfolio-app .portfolio-main :is(h1, h2)[tabindex="-1"]:focus { outline: none; }
+.portfolio-app .hero { grid-template-columns: 1.15fr 1fr; gap: 32px 40px; align-content: center; }
+.portfolio-app .hero h1 { font-size: clamp(2.5rem, 3.8vw, 3.75rem); }
+.portfolio-app .hero-description { max-width: 520px; }
+.portfolio-app .hero-art { height: 380px; padding-inline: 25px; }
+.portfolio-app .hero .eyebrow { font-size: .75rem; letter-spacing: .8px; margin-bottom: 22px; }
+.portfolio-app .floating-label { right: -16px; }
+.portfolio-app .intro-strip { grid-column: 1 / -1; margin-top: 16px; border-bottom: 0; background: transparent; }
+.portfolio-app .strip-inner { width: 100%; min-height: 60px; gap: 14px; font-size: .75rem; letter-spacing: .6px; }
+.portfolio-app .portfolio-main > .about-section { grid-template-columns: .5fr 1fr; gap: 40px; align-content: start; }
+.portfolio-app .portfolio-main > .skills-wrap { padding: 0; background: #f8fafc; }
+.portfolio-app .skills-wrap > .section { width: 100%; padding: 40px; }
+.portfolio-app .skill-card { padding: 24px; }
+.portfolio-app .skill-card p { line-height: 1.7; }
+.portfolio-app .section-heading { gap: 25px; }
+.portfolio-app .section-heading > p { max-width: 285px; }
+.portfolio-app .featured-project { grid-template-columns: 1fr 1fr; }
+.portfolio-app .project-overview { padding: 28px; }
+.portfolio-app .project-cover { padding: 24px 18px; }
+.portfolio-app .education-section { grid-template-columns: .85fr 1.15fr; gap: 40px; align-content: start; }
+.portfolio-app .achievements-section { align-content: start; gap: 40px; }
+.portfolio-app .achievements-section > div { border-top: 0; padding-top: 0; }
+.portfolio-app .achievements-section > .achievement-note { background: #f5f8fb; border: 1px solid var(--line); border-top: 4px solid var(--amber); border-radius: 12px; padding: 32px; }
+.portfolio-app .achievement-note h3 { font-size: 1.75rem; }
+.portfolio-app .portfolio-main > .contact-section { background: var(--navy); border-color: var(--navy); }
+.portfolio-app .contact-inner { width: 100%; padding: 0; }
+.portfolio-app .contact-details { grid-template-columns: 1.4fr 1fr; }
+@media (max-width: 1200px) {
+  .portfolio-app .portfolio-shell { grid-template-columns: 230px minmax(0, 1fr); }
+  .portfolio-app .portfolio-main { padding: 24px; }
+  .portfolio-app .portfolio-main > section, .portfolio-app .skills-wrap > .section { padding: 32px; }
+  .portfolio-app .portfolio-main > .skills-wrap { padding: 0; }
+  .portfolio-app .hero { grid-template-columns: 1fr; }
+  .portfolio-app .hero-art { width: min(380px, calc(100% - 16px)); margin: 0 auto; }
+  .portfolio-app .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .portfolio-app .experience-grid { grid-template-columns: 1fr; }
+  .portfolio-app .portfolio-main > .about-section, .portfolio-app .education-section { grid-template-columns: 1fr; gap: 20px; }
+  .portfolio-app .featured-project { display: flex; flex-direction: column; }
+  .portfolio-app .project-cover { order: -1; border-left: 0; border-bottom: 1px solid var(--line); }
+  .portfolio-app .section-heading { display: block; }
+  .portfolio-app .section-heading > p { max-width: none; margin-top: 18px; }
+  .portfolio-app .section-heading .outline-tag { display: inline-block; margin-top: 18px; }
+  .portfolio-app .achievements-section { grid-template-columns: 1fr; gap: 25px; }
+}
+@media (max-width: 900px) {
+  .portfolio-app .portfolio-shell { grid-template-columns: minmax(0, 1fr); }
+  .portfolio-app .portfolio-sidebar { display: none; position: fixed; z-index: 20; inset: 82px 20px auto; max-height: calc(100vh - 102px); max-height: calc(100dvh - 102px); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 16px 50px #182c4329; padding: 16px; }
+  .portfolio-app .sections-open .portfolio-sidebar { display: flex; }
+  .portfolio-app .sidebar-brand, .portfolio-app .sidebar-profile, .portfolio-app .sidebar-footer { display: none; }
+  .portfolio-app .section-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding: 0; width: 100%; }
+  .portfolio-app .section-nav a { font-size: .875rem; gap: 10px; padding: 14px 12px; }
+  .portfolio-app .workspace-header { min-height: 72px; padding: 14px 24px; gap: 16px; }
+  .portfolio-app .workspace-breadcrumb { margin-right: auto; }
+  .portfolio-app .workspace-breadcrumb > span { display: none; }
+  .portfolio-app .workspace-contact { display: none; }
+  .portfolio-app .mobile-wordmark { display: block; font-size: 34px; margin-right: 8px; }
+  .portfolio-app .section-menu { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 12px; border: 1px solid #c8d3df; background: #fff; border-radius: 8px; color: var(--navy); font: 600 .875rem 'Segoe UI', system-ui, sans-serif; cursor: pointer; }
+  .portfolio-app .section-menu[aria-expanded="true"] { background: #fff4d9; border-color: #edb548; }
+  .portfolio-app .section-menu:focus-visible { outline: 3px solid #b47c3b; outline-offset: 3px; }
+}
+@media (max-width: 600px) {
+  .portfolio-app .portfolio-main { padding: 16px 12px; }
+  .portfolio-app .workspace-header { padding-inline: 20px; }
+  .portfolio-app .workspace-breadcrumb strong { font-size: .875rem; }
+  .portfolio-app .portfolio-main > section, .portfolio-app .skills-wrap > .section { padding: 25px 20px; border-radius: 12px; }
+  .portfolio-app .portfolio-main > .skills-wrap { padding: 0; }
+  .portfolio-app .hero { gap: 30px; }
+  .portfolio-app .hero h1 { font-size: clamp(2rem, 8.4vw, 2.75rem); letter-spacing: -1.4px; }
+  .portfolio-app .hero-art { height: 330px; padding-inline: 20px; }
+  .portfolio-app .monogram { font-size: 165px; }
+  .portfolio-app .floating-label { right: -8px; font-size: .625rem; padding-right: 14px; }
+  .portfolio-app .hero-actions { gap: 14px; }
+  .portfolio-app .hero-actions .button { padding: 15px; }
+  .portfolio-app .strip-inner { flex-wrap: wrap; justify-content: flex-start; gap: 10px 16px; padding-top: 20px; font-size: .6875rem; }
+  .portfolio-app .strip-inner > span:nth-child(even) { display: none; }
+  .portfolio-app .strip-inner > span:last-child { display: inline; }
+  .portfolio-app .skills-grid { grid-template-columns: 1fr; }
+  .portfolio-app .skill-card, .portfolio-app .experience-card { padding: 22px; }
+  .portfolio-app .project-overview { padding: 23px; }
+  .portfolio-app .project-brand { flex-wrap: wrap; }
+  .portfolio-app .project-overview h3 { font-size: 1.65rem; }
+  .portfolio-app .project-cover { padding: 15px; }
+  .portfolio-app .contact-details { grid-template-columns: 1fr; }
+  .portfolio-app .about-facts { grid-template-columns: 1fr; }
+  .portfolio-app .achievements-section > .achievement-note { padding: 24px; }
+}
+@media (max-width: 380px) {
+  .portfolio-app .section-nav { grid-template-columns: 1fr; }
+}
+@media print {
+  .portfolio-app, .portfolio-app .portfolio-page, .portfolio-app .portfolio-shell { height: auto; overflow: visible; }
+  .portfolio-app .portfolio-shell, .portfolio-app .portfolio-workspace { display: block; }
+  .portfolio-sidebar, .workspace-header { display: none !important; }
+  .portfolio-app .portfolio-main { overflow: visible; padding: 0; }
+  .portfolio-app .portfolio-main > section, .portfolio-app .portfolio-main > section[hidden] { display: block !important; min-height: 0; background: white; color: black; border: 0; box-shadow: none; padding: 20px 0; }
+  .portfolio-app .skills-wrap > .section { padding: 20px 0; }
+  .portfolio-app .contact-label, .portfolio-app .contact-details a { color: black; }
+}

@@ -1,10 +1,12 @@
 # Terenz Exaltado — Personal Portfolio
 
-A responsive, buildless website made with HTML and CSS. No installation, JavaScript, or external fonts are required.
+A responsive, buildless website made with HTML, CSS, and plain JavaScript. No installation, framework, or external fonts are required.
 
 ## Open the website
 
-Open `public/index.html` in any modern web browser. Keep the entire `public` folder together: both HTML pages, `styles.css`, `optima-theme.css`, `favicon.svg`, and `assets/`.
+Open `public/index.html` in any modern web browser. Keep the entire `public` folder together, including both HTML pages, all CSS files, `portfolio.js`, `favicon.svg`, and `assets/`.
+
+The homepage presents one section at a time. Use the sidebar on desktop or the Sections menu on mobile to switch between Overview, About Me, Skills, Projects, Experience, Education, Achievements, and Contact. Each view has its own scroll area within the shared page layout. Section links such as `index.html#skills` open the matching view, and browser Back/Forward restores the selected section. With JavaScript disabled, the complete portfolio remains readable as a standard page. Printing includes every section.
 
 The Projects section links to `public/maliwanag-optima.html`, a project detail page with an overview, the developer’s role, features, technology stack, and full-size screenshots.
 
@@ -40,7 +42,7 @@ Portfolio/
 
 The site introduces Terenz as a BSIT student and entry-level IT Specialist applicant. It includes About Me, Technical Skills, Projects, Academic Experience, Education, Achievements and Awards, and Contact Information. Maliwanag Optima is the featured academic project; other experience covers Cisco networking labs, PHP/MySQL web applications, and hardware and software maintenance. Education lists the in-progress BSIT degree at UNO-R and secondary schooling at LCC-B. The award section lists Eagle Scout, Boy Scouts of the Philippines. Contact information uses Bacolod City as the location.
 
-The visual monogram is made with CSS. No external fonts, scripts, or dependencies are needed to view the portfolio.
+The visual monogram is made with CSS. All styles and the section-navigation script are local; no external fonts, scripts, or dependencies are needed to view the portfolio.
 
 ## Project asset credits
 
