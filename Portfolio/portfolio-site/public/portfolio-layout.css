@@ -20,9 +20,9 @@
 .workspace-contact { font-size: .875rem; font-weight: 600; padding: 10px 16px; border: 1px solid #d9e1e9; border-radius: 8px; }
 .workspace-contact:hover { background: #fff4d9; border-color: #f1d89b; }
 .mobile-wordmark, .section-menu { display: none; }
-.portfolio-app { height: 100%; scroll-behavior: auto; }
+.portfolio-app { height: 100%; overflow: hidden; scroll-behavior: auto; }
 .portfolio-app .portfolio-page { height: 100%; overflow: hidden; }
-.portfolio-app .portfolio-shell { display: grid; grid-template-columns: 260px minmax(0, 1fr); height: 100vh; height: 100dvh; }
+.portfolio-app .portfolio-shell { position: fixed; inset: 0; display: grid; grid-template-columns: 260px minmax(0, 1fr); height: 100vh; height: 100dvh; }
 .portfolio-app .portfolio-sidebar { display: flex; flex-direction: column; overflow-y: auto; min-height: 0; padding: 32px 22px 24px; }
 .portfolio-app .portfolio-workspace { min-width: 0; min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr); }
 .portfolio-app .portfolio-main { padding: 32px; overflow-y: auto; overscroll-behavior-y: contain; scrollbar-gutter: stable; min-height: 0; scroll-behavior: auto; }
@@ -121,6 +121,7 @@
 @media print {
   .portfolio-app, .portfolio-app .portfolio-page, .portfolio-app .portfolio-shell { height: auto; overflow: visible; }
   .portfolio-app .portfolio-shell, .portfolio-app .portfolio-workspace { display: block; }
+  .portfolio-app .portfolio-shell { position: static; inset: auto; }
   .portfolio-sidebar, .workspace-header { display: none !important; }
   .portfolio-app .portfolio-main { overflow: visible; padding: 0; }
   .portfolio-app .portfolio-main > section, .portfolio-app .portfolio-main > section[hidden] { display: block !important; min-height: 0; background: white; color: black; border: 0; box-shadow: none; padding: 20px 0; }
