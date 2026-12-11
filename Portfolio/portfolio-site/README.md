@@ -10,7 +10,7 @@ The homepage presents one section at a time. Use the sidebar on desktop or the S
 
 The Projects section links to `public/maliwanag-optima.html`, a project detail page with an overview, the developer’s role, features, technology stack, and full-size screenshots.
 
-The Achievements view includes six scouting certificates: Eagle Scout, the National Board of Review for Eagle Scout, the Venturer Scout Board of Review, the 3rd One Visayas Jamboree, the 2017 Council Scout Youth Forum, and the 20th Jamboree on the Internet (JOTA–JOTI). Select a preview to open the certificate viewer, browse the collection, or zoom in. Every card also links directly to the original PDF. Dates and titles follow the supplied certificates.
+The Eagle Scout card in Achievements has a **See certificates** button that expands a gallery of six scouting certificates: Eagle Scout, the National Board of Review for Eagle Scout, the Venturer Scout Board of Review, the 3rd One Visayas Jamboree, the 2017 Council Scout Youth Forum, and the 20th Jamboree on the Internet (JOTA–JOTI). Select a preview to open the certificate viewer, browse the collection, or zoom in. Every card also links directly to the original PDF. Dates and titles follow the supplied certificates. Without JavaScript, the gallery remains visible; printing includes the certificates even when the gallery is collapsed.
 
 `public/assets/certificates/` contains the original PDFs, their extracted JPEG scans, and smaller thumbnails. CSS displays sideways scans upright without changing the source documents. Full scans load only when selected. `certificates.css` and `certificates.js` provide the gallery and accessible dialog; without JavaScript, preview links open the PDFs.
 

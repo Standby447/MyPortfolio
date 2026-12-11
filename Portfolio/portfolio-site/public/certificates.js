@@ -1,4 +1,18 @@
 (() => {
+  const collectionToggle = document.querySelector('.certificate-collection-toggle');
+  const collection = document.getElementById('certificate-collection');
+  if (collectionToggle && collection) {
+    collection.hidden = true;
+    collectionToggle.hidden = false;
+    collectionToggle.setAttribute('aria-expanded', 'false');
+    collectionToggle.addEventListener('click', () => {
+      const expanded = collection.hidden;
+      collection.hidden = !expanded;
+      collectionToggle.setAttribute('aria-expanded', String(expanded));
+      collectionToggle.textContent = expanded ? 'Hide certificates' : 'See certificates';
+    });
+  }
+
   const dialog = document.getElementById('certificate-viewer');
   const previews = [...document.querySelectorAll('[data-certificate]')];
   if (!dialog || typeof dialog.showModal !== 'function' || !previews.length) return;

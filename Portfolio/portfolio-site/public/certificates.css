@@ -8,6 +8,12 @@
 .scouting-highlight .small-caption { color: #785712; }
 .scouting-highlight h3 { font-size: 1.5rem; font-weight: 650; margin: 8px 0 4px; }
 .scouting-highlight p { color: #695b41; font-size: .9375rem; margin: 0; }
+.scouting-highlight { flex-wrap: wrap; }
+.scouting-highlight > div { flex: 1; min-width: 0; }
+.scouting-highlight .certificate-collection-toggle { background: var(--navy); border-color: var(--navy); color: #fff; margin-left: auto; }
+.scouting-highlight .certificate-collection-toggle:hover { background: #264f78; border-color: #264f78; }
+.certificate-collection-toggle[hidden], .certificate-collection[hidden] { display: none !important; }
+.certificate-collection-title { font-size: 1.25rem; font-weight: 650; margin: 0 0 10px; }
 .certificate-intro { font-size: .9375rem; color: var(--muted); margin-bottom: 22px; }
 .certificate-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .certificate-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: white; min-width: 0; }
@@ -50,6 +56,7 @@
   .portfolio-app .achievements-section > .scouting-highlight { gap: 16px; padding: 20px; }
   .scouting-highlight .achievement-icon { font-size: 36px; }
   .scouting-highlight h3 { font-size: 1.375rem; }
+  .scouting-highlight .certificate-collection-toggle { width: 100%; margin-left: 0; }
   .certificate-preview { height: 240px; }
   .certificate-info { padding: 22px; }
   .certificate-viewer { width: calc(100% - 16px); max-height: calc(100dvh - 16px); border-radius: 12px; }
@@ -59,6 +66,8 @@
   .certificate-pagination { width: 100%; justify-content: space-between; gap: 10px; }
 }
 @media print {
+  .portfolio-app .certificate-collection[hidden] { display: block !important; }
+  .certificate-collection-toggle { display: none !important; }
   .certificate-grid { grid-template-columns: 1fr 1fr; }
   .certificate-card { break-inside: avoid; }
   .certificate-preview { height: 200px; }
