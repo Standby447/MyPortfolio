@@ -160,3 +160,64 @@ h2 { font-weight: 600; }
   .contact-content em { color: #182c43; }
   .case-hero, .case-overview, .case-features, .gallery-section { padding-block: 20px; }
 }
+
+/* Resume-aligned profile, academic experience, and education. */
+nav a, .header-contact { font-size: .875rem; }
+.hero .eyebrow { font-size: .75rem; line-height: 1.8; letter-spacing: 1.2px; }
+.hero-description, .about-content > p, .skill-card p, .project-overview > p,
+.achievement-note p, .contact-content p { font-size: 1rem; }
+.hero-actions { flex-wrap: wrap; gap: 18px 25px; }
+.button, .text-link { font-size: .875rem; }
+.hero-footnote, .section-heading > p { font-size: .875rem; }
+.about-facts dt, .project-facts dt, .section-label, .small-caption { font-size: .75rem; }
+.about-facts dd, .project-facts dd { font-size: .875rem; }
+.tech-tags li { font-size: .875rem; }
+.professional-skills { margin-top: 32px; padding-top: 28px; border-top: 1px solid #d7e0e9; }
+.professional-skills h3 { font-size: 1.125rem; font-weight: 600; margin-bottom: 16px; }
+.professional-skills ul { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 30px; margin: 0; padding-left: 20px; color: var(--muted); line-height: 1.8; }
+.experience-section { padding-top: 0; }
+.experience-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.experience-card { display: flex; flex-direction: column; align-items: flex-start; padding: 28px; background: white; border: 1px solid var(--line); border-radius: 12px; min-width: 0; }
+.experience-card .eyebrow { color: #99630b; font-size: .75rem; line-height: 1.8; letter-spacing: 1px; margin-bottom: 18px; }
+.experience-card h3 { font-size: 1.25rem; font-weight: 600; line-height: 1.4; margin-bottom: 14px; }
+.experience-card > p:not(.eyebrow) { font-size: 1rem; color: var(--muted); }
+.experience-card .tech-tags { margin-top: auto; }
+.education-section { display: grid; grid-template-columns: .85fr 1.15fr; gap: 75px; padding-top: 0; }
+.education-list { border-top: 1px solid var(--line); }
+.education-item { padding: 27px 0; border-bottom: 1px solid var(--line); }
+.education-status { display: block; font-size: .875rem; font-weight: 600; color: #99630b; margin-bottom: 12px; }
+.education-item h3 { font-size: 1.25rem; font-weight: 600; line-height: 1.5; margin-bottom: 8px; }
+.education-item p { font-size: 1rem; color: var(--muted); margin-bottom: 0; }
+.education-item .education-meta { font-size: .875rem; margin-top: 4px; }
+.contact-content p { max-width: 650px; }
+.contact-details { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 28px; font-style: normal; padding-top: 25px; border-top: 1px solid #678099; }
+.contact-details > div { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; min-width: 0; font-size: 1rem; line-height: 1.8; }
+.contact-label { color: #ccd7e2; font-size: .75rem; letter-spacing: 1.4px; }
+.contact-details .email-link { font-size: 1rem; }
+.contact-details a:hover { color: var(--accent); }
+@media (max-width: 1050px) {
+  .experience-grid { grid-template-columns: 1fr; }
+  .education-section { gap: 35px; }
+  .contact-details { grid-template-columns: 1.4fr 1fr; }
+}
+@media (max-width: 900px) {
+  .header-inner { flex-wrap: wrap; gap: 12px; padding-block: 20px 12px; }
+  .header-inner nav { order: 3; width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px; padding-top: 8px; }
+  .detail-header .header-inner { flex-wrap: nowrap; }
+}
+@media (max-width: 760px) {
+  .professional-skills ul, .education-section, .contact-details { grid-template-columns: 1fr; }
+  .experience-section, .education-section { padding-top: 0; }
+  .education-section { gap: 20px; }
+  .experience-card { padding: 25px; }
+  .hero .eyebrow { font-size: .75rem; letter-spacing: .8px; }
+  .header-inner nav a, .header-contact { font-size: .875rem; }
+  .header-inner nav { justify-content: flex-start; gap: 4px 20px; }
+}
+@media print {
+  .experience-grid { grid-template-columns: 1fr; }
+  .education-section { display: block; }
+  .experience-card, .education-item { break-inside: avoid; }
+  .contact-details { grid-template-columns: 1fr 1fr; border-color: #596a7e; }
+  .contact-label, .contact-details a { color: #182c43; }
+}

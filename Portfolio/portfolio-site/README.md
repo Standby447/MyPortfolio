@@ -34,11 +34,11 @@ Portfolio/
 - Edit personal details and section content in `public/index.html`.
 - Change base styles in `public/styles.css` and the Maliwanag Optima theme in `public/optima-theme.css`. The navy, amber, white, and slate colors follow the project’s dashboard theme.
 - Add genuine projects to the Projects section, including a description, your role, tools, evidence, and any external credits.
-- Add certificates and achievements when available.
-- The Skills section documents technologies present in Maliwanag Optima. The developer confirmed independently building its frontend and backend. No proficiency ratings are claimed.
-- Email links open the visitor’s configured mail application.
+- Keep education, technical skills, academic experience, and awards consistent with the resume. The current content reflects `Resume.pdf` supplied on December 11, 2026, alongside the existing Maliwanag Optima project documentation.
+- The Skills section covers IT support, networking, web development, databases, testing, and data visualization. Maliwanag Optima’s specialized stack remains on its project detail page. No proficiency ratings or professional employment are claimed.
+- Email links open the visitor’s configured mail application; phone links use the two contact numbers from the resume.
 
-The site includes About Me, Technical Skills, Projects, Certifications and Achievements, and Contact Information. Maliwanag Optima is the featured project. Certifications and achievements remain unlisted because none were supplied.
+The site introduces Terenz as a BSIT student and entry-level IT Specialist applicant. It includes About Me, Technical Skills, Projects, Academic Experience, Education, Achievements and Awards, and Contact Information. Maliwanag Optima is the featured academic project; other experience covers Cisco networking labs, PHP/MySQL web applications, and hardware and software maintenance. Education lists the in-progress BSIT degree at UNO-R and secondary schooling at LCC-B. The award section lists Eagle Scout, Boy Scouts of the Philippines. Contact information uses Bacolod City as the location.
 
 The visual monogram is made with CSS. No external fonts, scripts, or dependencies are needed to view the portfolio.
 
